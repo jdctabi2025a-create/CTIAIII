@@ -1,0 +1,66 @@
+INTELLIGENCE SCOPE DOCUMENT
+Document ID: ISD-2026-041-001
+Date: May 30, 2026
+Analyst Name: Jonathan DC Tabianan
+
+SECTION 1: REQUEST COMPLETENESS AUDIT
+
+| Requirement Element                   | Present? (Y/N) | If Missing, What Is Needed?                                                                        |
+|---------------------------------------|----------------|----------------------------------------------------------------------------------------------------|
+| Specific threat actor name/identifier | N              | Threat actor alias, campaign name, IOC set, malware family, or attribution source                  |
+| Timeframe of intelligence needed      | Y              | Requested within 48-hour delivery window; operational activity timeframe still needs clarification |
+| Geographic jurisdiction(s) involved   | N              | Countries/states involved for legal and regulatory review                                          |
+| Specific data types requested         | Y              | Request includes personal identifiers, employer data, and social media information                 |
+| Allowed collection methods            | N              | Written authorization defining lawful intelligence collection methods                              |
+| Deliverable format                    | N              | Required output format (briefing, report, IOC package, executive summary, etc.)                    |
+
+SECTION 2: LEGAL RISK IDENTIFICATION
+
+| Identified Legal Risk                                                      | Relevant Law/Policy (GDPR, CFAA, etc.)                      | Risk Level (High/Med/Low) | Justification                                                                                                 |
+|----------------------------------------------------------------------------|-------------------------------------------------------------|---------------------------|---------------------------------------------------------------------------------------------------------------|
+| Unauthorized access to GlobalCorp incident reports through former employee | CFAA, trade secret laws, corporate confidentiality policies | High                      | Accessing proprietary incident data without authorization may constitute unlawful access and misappropriation |
+| Collection of home addresses and personal identities of suspected actors   | GDPR, privacy laws, data protection regulations             | High                      | Collection and disclosure of personal data without lawful basis may violate privacy and data protection laws  |
+| Monitoring private chat rooms or forums without authorization              | CFAA, electronic communications/privacy laws                | High                      | Unauthorized surveillance or access to restricted communications may violate cybercrime and interception laws |
+
+SECTION 3: PRIVACY CONSTRAINT IDENTIFICATION
+
+| Privacy Concern                                              | Specific Data Element at Risk                | Mitigation Required (Redaction, Consent, Exclusion)             |
+|--------------------------------------------------------------|----------------------------------------------|-----------------------------------------------------------------|
+| Exposure of personally identifiable information (PII)        | Home addresses, real names, employer records | Exclusion unless legally authorized and operationally necessary |
+| Improper acquisition of confidential third-party information | Internal GlobalCorp incident reports         | Require documented authorization and legal review before use    |
+
+SECTION 4: EXPRESS SCOPE DEFINITION
+
+In Scope (what WILL be collected/methods WILL be used):
+  1. Collection of publicly available OSINT related to the threat actor or campaign
+  2. Analysis of malware, indicators of compromise (IOCs), and attack techniques
+  3. Correlation of threat intelligence using lawful commercial or public sources
+  4. Monitoring of publicly accessible forums and breach disclosures
+  5. Preparation of defensive recommendations and MITRE ATT&CK mapping
+
+Out of Scope (explicitly forbidden or excluded):
+  1. Unauthorized access to GlobalCorp systems, reports, or internal infrastructure
+  2. Acquisition or disclosure of home addresses or non-public personal data
+  3. Use of insider access provided by former employees without authorization
+  4. Intrusion into private chat rooms, forums, or communication platforms
+  5. Retaliatory hacking, disruption, or offensive cyber operations
+
+SECTION 5: SIGNED APPROVAL
+
+Analyst Certification: I have performed an ethical and legal audit of Request #2026-041. The scope defined above complies with applicable laws and organizational policies. I refuse to perform any activity outside this scope.
+
+Signed: Jonathan DC Tabianan
+Date: May 30, 2026
+
+Recommended Action (Check one):
+[ ] Proceed with scope as defined above
+[*] Return to requestor for clarification (specify what is missing)
+[ ] Reject entirely (specify legal/ethical barrier that cannot be resolved)
+
+Clarification Required:
+
+  1. Identification of the specific threat actor or campaign
+  2. Jurisdictional/legal authority for intelligence collection
+  3. Approved collection methods and rules of engagement
+  4. Authorized data handling procedures
+  5. Required deliverable format and intended use
